@@ -2,25 +2,7 @@
 
 ## openSAP
 
-- [ ] [Building Applications on SAP BTP with Microsoft Services](https://open.sap.com/courses/btpma1)
-  - [x] [Week 1](https://open.sap.com/courses/btpma1/items/4UGktquz2GaKaEQ6SuQG6y)
-  - [x] [Week 2](https://open.sap.com/courses/btpma1/items/7rnV7GkcaYmWDLXaD55i9t)
-    - [ ] [Exercise: Setting up the development environment (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week2/Unit1)
-    - [ ] [Exercise: Setting up SAP Integration Suite (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week2/Unit2)
-    - [ ] [Exercise: Publish documents from SAP S/4HANA to SharePoint (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week2/Unit3)
-    - [ ] [Exercise: Set up SAP Cloud Integration and Azure Traffic Manager (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week2/Unit4)
-  - [x] [Week 3](https://open.sap.com/courses/btpma1/items/46WnRff8wP2A7364jxkQ0P)
-    - [ ] [Exercise: Setup SAP Workflow Management in SAP BTP Trial (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week3/Unit1)
-    - [ ] [Exercise: Build Leave Request workflow (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week3/Unit2)
-    - [ ] [Exercise: Build SAP Conversational AI bot (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week3/Unit3)
-    - [ ] [Exercise: Sending adaptive cards from an SAP workflow (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week3/Unit4)
-    - [ ] [Exercise: Create calendar entry using Microsoft Graph (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week3/Unit5)
-  - [ ] [Week 4](https://open.sap.com/courses/btpma1/items/7EsxTXNJRcrOH3Dkp08Gqv)
-    - [ ] [Exercise: Set up SAP HANA Cloud and SAP Analytics Cloud environment (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week4/Unit1)
-    - [ ] [Exercise: Set up Microsoft Azure Data Explorer instance and load data (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week4/Unit2)
-    - [ ] [Exercise: Set up connection between SAP HANA Cloud and Microsoft Azure Data Explorer (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week4/Unit3)
-    - [ ] [Exercise: Connecting SAP Analytics Cloud with SAP HANA Cloud (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week4/Unit4)
-    - [ ] [Exercise: Create the end-to-end data flow (optional)](https://github.com/SAP-samples/btp-azure-opensap/tree/main/Week4/Unit5)
+
 
 ## SAP Learning Journey
 
