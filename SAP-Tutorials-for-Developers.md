@@ -1,0 +1,2 @@
+- [ ] [Start Developing in SAP BTP](https://developers.sap.com/mission.scp-1-start-developing.html)
+  - [x] [Get Ready to Develop on SAP BTP](https://developers.sap.com/group.scp-1-get-ready.html)
