@@ -3,6 +3,8 @@
   - [x] [Get Ready to Develop on SAP BTP](https://developers.sap.com/group.scp-1-get-ready.html)
 
 # Develop an SAP Fiori App Using SAP BTP, ABAP Environment
+Develop a travel booking SAP Fiori application using SAP BTP, ABAP environment on SAP Business Technology Platform.
+
 - [X] [Develop an SAP Fiori App Using SAP BTP, ABAP Environment](https://developers.sap.com/mission.cp-starter-extensions-abap.html)
   - [X] [Create an SAP BTP ABAP Environment Trial User](https://developers.sap.com/tutorials/abap-environment-trial-onboarding.html)
   - [X] [Develop a Fiori App Using the ABAP RESTful Application Programming Model (Managed Scenario)](https://developers.sap.com/group.abap-env-expose-cds-travel-model.html)
