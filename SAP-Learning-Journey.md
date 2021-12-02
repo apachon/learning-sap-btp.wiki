@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/Learning-SAP.jpg" width="416" height="292"/>
+  <img src="https://github.com/apachon/learning-sap-btp/blob/adfd7a29187f11f9a370ec8d73f1c769b5ad7b2b/images/Learning-SAP.jpg" width="416" height="292"/>
 </p>
 
 # Low-Code / No-Code Applications and Automations for Citizen Developers
