@@ -6,9 +6,7 @@
 
 ## SAP Learning Journey
 
-<p align="center">
-  <img src="https://github.com/apachon/learning-btp/blob/main/images/Learning-SAP.jpg" width="416" height="292"/>
-</p>
+
 
 - [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)
   
