@@ -15,6 +15,6 @@ Develop a travel booking SAP Fiori application using SAP BTP, ABAP environment o
 
 Se corresponde a los artículos:
 * [Entorno ABAP en SAP Business Technology Platform (I)](https://aancos.com/2021/12/02/entorno-abap-en-sap-business-technology-platform-i/)
-* [Entorno ABAP en SAP Business Technology Platform (II)](https://aancos.com/2021/12/02/entorno-abap-en-sap-business-technology-platform-ii/)
+* [Entorno ABAP en SAP Business Technology Platform (II)](https://aancos.com/2021/12/03/entorno-abap-en-sap-business-technology-platform-y-ii/)
 
 En el tutorial se crea una tabla y se expone vía CDS para crear una aplicación SAPUI5 en la que poder consultar la tabla y crear/eliminar entradas.
