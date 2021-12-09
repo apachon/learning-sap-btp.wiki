@@ -3,8 +3,7 @@
 </p>
 
 # Low-Code / No-Code Applications and Automations for Citizen Developers
-- [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)
-  
+- [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)  
   - [ ] [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
   - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
   - [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
@@ -17,7 +16,6 @@
 
 # Developing with SAP Extension Suite
 - [ ] [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
-  
   - [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
   - [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
   - [ ] [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
@@ -28,16 +26,12 @@
 
 # Modeling in SAP HANA Cloud
 - [ ] [Modeling in SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud)
-  
   - [ ] SAP HANA Cloud - Foundation
-    
     - [ ] [Unit 1 - Introduction to SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/opportunities-for-innovation-in-the-digital-world)
     - [ ] [Unit 2 - Administration of SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/basic-concepts-and-terminology-of-btp-and-sap-hana-cloud)
     - [ ] [Unit 3 - Analytical Processing with SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/developing-data-models-with-sap-hana-cloud)
     - [ ] [Unit 4 - Developing Applications on SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/basic-development-concepts)
-  
   - [ ] SAP HANA Cloud - Modeling
-    
     - [ ] [Unit 1 - SAP Business Application Studio](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/getting-started-with-sap-business-application-studio)
     - [ ] [Unit 2 - Calculation Views](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/introducing-calculation-views)
     - [ ] [Unit 3 - Using Nodes in Calculation Views](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/using-projection-nodes)
@@ -49,7 +43,6 @@
 
 # Developing Applications Running on SAP BTP Using SAP HANA Cloud
 - [ ] [Developing Applications Running on SAP BTP Using SAP HANA Cloud](https://learning.sap.com/learning-journey/developing-applications-running-on-sap-btp-using-sap-hana-cloud)
-  
   - [ ] SAP HANA Cloud - Foundation
     - [ ] [Unit 1 - Introduction to SAP HANA Cloud](https://learning.sap.com/learning-journey/developing-applications-running-on-sap-btp-using-sap-hana-cloud/opportunities-for-innovation-in-the-digital-world)
     - [ ] [Unit 2 - Administration of SAP HANA Cloud](https://learning.sap.com/learning-journey/developing-applications-running-on-sap-btp-using-sap-hana-cloud/basic-concepts-and-terminology-of-btp-and-sap-hana-cloud)
