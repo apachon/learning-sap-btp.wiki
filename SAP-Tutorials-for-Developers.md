@@ -18,3 +18,6 @@ Se corresponde a los artículos:
 * [Entorno ABAP en SAP Business Technology Platform (II)](https://aancos.com/2021/12/03/entorno-abap-en-sap-business-technology-platform-y-ii/)
 
 En el tutorial se crea una tabla y se expone vía CDS para crear una aplicación SAPUI5 en la que poder consultar la tabla y crear/eliminar entradas.
+
+Resumen de lo creado y lo que hay que tener claro.
+![](https://github.com/apachon/learning-sap-btp/blob/6c584c05d8d798b5c6ec9e3512b6496d7f21bda7/images/openSAP_cp13_Week_4_Unit_1_BusScen_Presentation_6.jpg)
