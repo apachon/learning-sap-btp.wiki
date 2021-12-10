@@ -7,6 +7,13 @@
   - [ ] [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
 ### Getting Started with Business Processes
 Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
+
+### What is a Business Process?
+#### Introduction
+Un proceso de negocio es un conjunto repetitivo de tareas o actividades que se completan para lograr un objetivo o resultado para un negocio.‎ Los pasos en un proceso pueden ser realizados por un individuo o un grupo, y pueden ser realizados manualmente o apoyados por la tecnología.‎
+
+#### The Difference Between Micro and Macro Processes
+
   - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
   - [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
   - [ ] [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
