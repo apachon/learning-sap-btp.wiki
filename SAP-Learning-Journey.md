@@ -13,6 +13,11 @@ Los procesos de negocio y la optimización de los procesos de negocio, son una p
 Un proceso de negocio es un conjunto repetitivo de tareas o actividades que se completan para lograr un objetivo o resultado para un negocio.‎ Los pasos en un proceso pueden ser realizados por un individuo o un grupo, y pueden ser realizados manualmente o apoyados por la tecnología.‎
 
 #### The Difference Between Micro and Macro Processes
+‎Los **micro procesos** son cortos, se completan en un número limitado de pasos y ayudan a lograr un solo resultado. Un buen ejemplo de un micro proceso es crear una solicitud de TI en el trabajo. Aquí, le hace una pregunta a su equipo de TI, alguien lo ayudará y luego se cierra la solicitud.‎
+
+Los **macro procesos** tienen un objetivo más amplio, como la incorporación de empleados, que se puede lograr con varios procesos más pequeños y relacionados. Si recuerda su primer día en un nuevo trabajo, su incorporación incluyó pasos como recopilar su identificación de empleado, recibir su equipo de TI y completar una capacitación de seguridad. Estos pueden ser micro procesos en sí mismos, pero se combinan para lograr el objetivo general de ayudarlo a establecerse en su nuevo trabajo.‎
+
+#### Long Tail Processes – A Great Focus for Citizen Development
 
   - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
   - [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
