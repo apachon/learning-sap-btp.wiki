@@ -124,6 +124,44 @@ Los beneficios de tener bien definidos los procesos puerden variar en cada caso,
 
 #### Introduction
 
+Hay tres tipos de participantes principales:
+
+- El participante principal.
+- El participante secundario.
+- Aquellos que necesitan ser informados del proceso.
+
+#### Primary Participants Own and Initiate
+
+Primero, están los participantes principales, y se pueden dividir en propietarios de procesos e iniciadores de procesos.‎
+
+- ‎Los propietarios son las personas dentro de una organización o departamento que son responsables de cómo funciona un proceso específico.
+- ‎Los iniciadores son los empleados que inician ese proceso.
+
+#### Secondary Participants Perform Actions and Make Decisions
+
+Los siguientes son los participantes secundarios. Estos nuevamente se pueden dividir en dos roles, participantes del proceso y participantes que toman decisiones.
+
+- ‎Los participantes del proceso son aquellos que necesitan realizar una acción o completar una tarea para que el proceso se ejecute con éxito.
+- ‎Luego tienes a los tomadores de decisiones, las personas que en algún momento deben decidir si el proceso puede continuar.
+
+Podemos comenzar a ver una imagen aquí, el propietario del proceso define el proceso, el iniciador lo inicia, el participante completa las tareas necesarias a medida que se ejecuta y el tomador de decisiones controla si el proceso continúa, necesita revisión o se detiene.‎
+
+#### Stakeholders in a Process Need to be Informed
+
+‎Además de los participantes primarios y secundarios, un proceso puede tener partes interesadas que necesitan ser informadas en el camino. Estos se pueden dividir en dos roles adicionales, aquellos que necesitan visibilidad en instancias de procesos individuales y aquellos que necesitan visibilidad de todas las instancias de ese proceso.
+
+‎No todos los procesos requieren todos los roles y, en algunos casos, la misma persona puede cumplir varios roles a la vez. Como aprendimos anteriormente, esto depende del proceso específico y del negocio que lo ejecuta.‎
+
+#### Summary: Roles in a Business Process
+
+‎Para recapitular, hay tres roles principales involucrados en un proceso de negocio. Tienes a los participantes principales, formados por propietarios e iniciadores. Tienes a los participantes secundarios, formados por participantes del proceso y tomadores de decisiones. Luego tiene los roles informados, las partes interesadas que necesitan vistas de procesos individuales o una visión general más amplia de todas las instancias de ese proceso en ejecución.‎
+
+### What is Business Process Management (BPM)?
+
+#### Introduction
+‎
+
+
 
 
 
