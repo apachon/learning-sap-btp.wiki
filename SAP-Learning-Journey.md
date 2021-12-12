@@ -7,9 +7,9 @@
 - [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)  
   - [ ] [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
     
-    ### Getting Started with Business Processes
+### Getting Started with Business Processes
     
-    Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
+Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
 
 ### What is a Business Process?
 
@@ -44,15 +44,10 @@ Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos esta
  Pasos típicos en un proceso de negocio:
 
 - Iniciación
-
 - Recopilación de datos
-
 - Enrutamiento
-
 - Decisión
-
 - Tarea humana
-
 - Administración de datos
 
 
