@@ -113,51 +113,25 @@ Impacto de estar trabajando con procesos mal definidos:
 
 
 
+## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
+## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
 
+## [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
 
+## [Unit 5 - Build Your First Portal With SAP Work Zone](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-first-portal-with-sap-work-zone)
 
+## [Unit 6 - Build Your First Process With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-your-first-process-with-sap-process-automation)
 
+## [Unit 7 - Build an SAP Extension With SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-an-sap-extension-with-sap-appgyver)
 
+## [Unit 8 - Build a Multi-Stage Workflow With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-multi-stage-workflow-with-sap-process-automation)
 
+## [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
 
+# [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-- [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
-
-- [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
-
-- [ ] [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
-
-- [ ] [Unit 5 - Build Your First Portal With SAP Work Zone](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-first-portal-with-sap-work-zone)
-
-- [ ] [Unit 6 - Build Your First Process With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-your-first-process-with-sap-process-automation)
-
-- [ ] [Unit 7 - Build an SAP Extension With SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-an-sap-extension-with-sap-appgyver)
-
-- [ ] [Unit 8 - Build a Multi-Stage Workflow With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-multi-stage-workflow-with-sap-process-automation)
-
-- [ ] [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
-
-# Developing with SAP Extension Suite
-
-- [ ] [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
+- [ ] [Developing with SAP Extension Suite]
   - [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
   - [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
   - [ ] [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
