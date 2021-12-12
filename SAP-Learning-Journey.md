@@ -35,9 +35,11 @@ Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos esta
 
 ‎Son variaciones en el mismo proceso, utilizando las mismas herramientas, pero de una manera que está desconectada de sus sistemas centrales como el software de gestión de relaciones con el cliente (CRM) y las bases de datos. Gran parte de la información que necesita para el formulario ya existe en el CRM, pero un gran proyecto de TI para conectar cada formulario al CRM sería costoso y llevaría mucho tiempo. Por lo tanto, sigue pidiendo a sus clientes que proporcionen datos que ya ha recopilado de ellos, y distribuye esos datos a otros departamentos. Este enfoque significa que todos están haciendo un trabajo repetitivo y administrando muchas hojas de cálculo diferentes.‎
 
-‎¿Cuál es la solución? La nueva tecnología low-code / no-code hace posible que los desarrolladores ciudadanos como usted construyan formularios que ya están conectados a los sistemas centrales. Sus datos de CRM podrían extraerse fácilmente, de modo que el formulario se rellene previamente y el cliente o vendedor solo necesite proporcionarle los datos que faltan en los sistemas de su empresa. Puede automatizar el proceso para enviar recordatorios, crear la nueva base de datos y distribuir la información a sus colegas. Puede construir todo esto usted mismo con herramientas de código bajo / sin código de funciones de arrastrar y soltar. Esto significa que ya no necesita esperar a que el soporte de TI cree las herramientas que necesita.‎
+‎¿Cuál es la solución? La nueva tecnología low-code/no-code hace posible que los desarrolladores ciudadanos como usted construyan formularios que ya están conectados a los sistemas centrales. Sus datos de CRM podrían extraerse fácilmente, de modo que el formulario se rellene previamente y el cliente o vendedor solo necesite proporcionarle los datos que faltan en los sistemas de su empresa. Puede automatizar el proceso para enviar recordatorios, crear la nueva base de datos y distribuir la información a sus colegas. Puede construir todo esto usted mismo con herramientas de low-code/no-code de funciones de arrastrar y soltar. Esto significa que ya no necesita esperar a que el soporte de TI cree las herramientas que necesita.‎
 
 #### Dissecting a Business Process into Steps
+
+![](https://github.com/apachon/learning-sap-btp/blob/8e0d7d9b0e792f106b7044b9dc598c06f2aa1db1/images/2021-12-12%2017_28_04-SAP%20Learning%20-%20What%20is%20a%20Business%20Process_%20y%201%20p%C3%A1gina%20m%C3%A1s%20-%20Trabajo_%20Microsoft%E2%80%8B%20.png)
 
  Pasos típicos en un proceso de negocio:
 
@@ -51,7 +53,7 @@ Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos esta
 
 - Tarea humana
 
-- Admonistración de datos
+- Administración de datos
 
 
 
