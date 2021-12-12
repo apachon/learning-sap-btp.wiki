@@ -84,6 +84,61 @@ Finalmente, y vale la pena señalar que estos pasos no necesariamente tienen que
 
 ### Why are Business Processes so Important?
 
+#### Introduction
+
+Tener procesos de negocio bien definidos ayuda a una empresa a funcionar de manera eficiente y, en última instancia, a mejorar su rentabilidad.
+
+#### Poorly Defined Processes Are Poorly Performing Processes
+
+Impacto de estar trabajando con procesos mal definidos:
+
+- El rendimiento individual y las expectativas de la empresa a menudo se pierden.‎
+- Hay largos plazos de entrega hasta que los nuevos empleados producen resultados.‎
+- ‎Los mismos desafíos provocan repetidamente respuestas caóticas, reactivas y variables.‎
+- La falta de atención a la calidad y la mejora continua a lo largo del tiempo conduce a la complacencia, el estancamiento y la pérdida de competitividad.‎
+- La moral del personal es baja sin una causa obvia.‎
+
+#### Run Your Processes Like Clockwork for Reliable Results
+
+‎Al identificar y optimizar las tareas clave que una empresa necesita para tener éxito, verá varios beneficios:
+
+- Con menos tiempo dedicado a procesos ineficientes, hay más tiempo para que las personas se centren en el trabajo que puede marcar la diferencia. Por lo tanto, en lugar de perseguir correos electrónicos o administrar, los empleados tienen tiempo para ser creativos o resolver problemas. Esto no solo hace que sus roles sean más agradables, sino que también aumenta significativamente su productividad.‎
+- Un aumento en la productividad a menudo también viene con una reducción en los costos para una empresa.
+- Los procesos bien administrados ayudan a mejorar la comunicación entre las personas y los departamentos, pueden eliminar la confusión o frustración diaria y aumentar la responsabilidad dentro de un equipo. En lugar de culpar a un proceso, los miembros del equipo asumirán más responsabilidad y se centrarán en sus objetivos.‎
+- Si volvemos a mirar el panorama general, al tener un registro de procesos claramente definidos, el negocio puede ser cada vez más ágil. Por lo tanto, cuando se necesitan cambios en un proceso documentado, las soluciones se pueden encontrar rápidamente y desplegar.‎
+
+#### Summary - The Benefits of Well-Defined Business Processes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
 - [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
