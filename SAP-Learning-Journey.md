@@ -109,6 +109,20 @@ Impacto de estar trabajando con procesos mal definidos:
 
 #### Summary - The Benefits of Well-Defined Business Processes
 
+Los beneficios de tener bien definidos los procesos puerden variar en cada caso, pero un conjunto de procesoso comerciales claramente definidos puede proporcionar lo siguiente:
+
+- Mejorar la eficiencia.
+- Aumentar la productividad.
+- Empoderar a las personas.
+- Optimizar la comunicación.
+- Permitir que una empesa sea cada vez más ágil.
+- Mejorar las posibilidades de rentabilidad de una empresa.
+
+‎Cuando piensas en estos beneficios como desarrollador ciudadano, y en lo que aprendimos en las lecciones anteriores, es obvio que tener un proceso claramente definido que funcione bien, incluso si es altamente manual y repetitivo, es el precursor de la automatización de un proceso.‎
+
+### Identifying Key Roles in a Business Process
+
+#### Introduction
 
 
 
@@ -131,7 +145,6 @@ Impacto de estar trabajando con procesos mal definidos:
 
 # [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
 
-- [ ] [Developing with SAP Extension Suite]
   - [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
   - [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
   - [ ] [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
