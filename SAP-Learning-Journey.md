@@ -159,7 +159,32 @@ Podemos comenzar a ver una imagen aquí, el propietario del proceso define el pr
 ### What is Business Process Management (BPM)?
 
 #### Introduction
+
+Ahora analizaremos el papel de la gestión de procesos de negocio (BPM). Este es un enfoque utilizado para identificar, analizar, medir y mejorar los procesos de una organización. A pesar de que regularmente se confunde con "solo otro tipo de software", BPM no es una tecnología o pieza de software en absoluto. En cambio, debe verse más como un impulso para la excelencia operativa, ayudando a una empresa a funcionar más rápido, mejor y a un costo menor.‎
 ‎
+#### The Six Stages of the BPM Lifecycle
+
+El ciclo de vida de una BPM consta de las siguientes etapas.
+
+- ‎Diseño: donde se identifican los procesos existentes y luego se diseñan nuevas versiones.
+- Modelo: ‎‎donde se observa cómo debe comportarse el proceso en diferentes escenarios.‎
+- ‎Implementación: ‎‎donde se lleva a cabo el proceso y está el desarrollo de aplicaciones de soporte.‎
+- Monitorización:‎‎ donde se realiza un seguimiento de las mejoras para ver cómo funcionan.‎
+‎- Optimización:‎‎ donde se sigue modificando y mejorando el proceso.‎
+- ‎Reingeniera: ‎‎donde se busca simplificar un proceso si se ha vuelto demasiado complejo o no está entregando las mejoras requeridas.‎
+
+#### The Benefits of Managing the Business Process Lifecycle
+
+‎Al ejecutar el ciclo de vida de BPM, las empresas pueden beneficiarse de varias maneras. Estas incluyen:‎
+
+- Visibilidad mejorada de la actividad de la organización y control sobre las tareas clave que hacen que un negocio sea exitoso.‎
+- La capacidad de identificar y resolver cuellos de botella o bloqueadores, ahorrando tiempo y costes.‎
+- ‎Mejora de la colaboración y la comunicación en toda la empresa, lo que permite al personal centrarse en el trabajo que agrega más valor.‎
+- ‎Mayor agilidad, porque los procesos transparentes y consistentemente documentados se pueden adaptar o modernizar más rápidamente cuando sea necesario.‎
+- ‎Como se mencionó anteriormente, BPM ayuda a una empresa a lograr la eficiencia organizacional.‎
+
+#### The Challenges of Business Process Management
+
 
 
 
