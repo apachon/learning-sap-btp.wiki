@@ -2,10 +2,9 @@
   <img src="https://github.com/apachon/learning-sap-btp/blob/adfd7a29187f11f9a370ec8d73f1c769b5ad7b2b/images/Learning-SAP.jpg" width="416" height="292"/>
 </p>
 
-# Low-Code / No-Code Applications and Automations for Citizen Developers
+# [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers) 
 
-- [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)  
-  - [ ] [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
+## [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
     
 ### Getting Started with Business Processes
     
