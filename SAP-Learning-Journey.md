@@ -50,7 +50,40 @@ Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos esta
 - Tarea humana
 - Administración de datos
 
+#### The Initiation Step
 
+‎El primer paso es cuando el proceso se inicia en función de una necesidad o desencadenante desde dentro de una organización.
+
+#### The Data Collection Step
+
+Esto detalla dónde y qué información se recopila en un proceso para proporcionar los detalles y el contexto necesarios para otros participantes del proceso. Esto puede ser en forma de campos de información estructurados o abiertos, puede ser documentos basados en texto o adjuntos, y puede ser rellenado previamente o ingresado manualmente automáticamente.
+
+#### The Routing Step (Business Rules)
+
+Define cuándo debe avanzar el proceso y a quién debe ir a continuación. Puede ser automático o manual, puede ser para individuos o departamentos específicos. Puede ser condicional, basado en ciertos factores como el umbral presupuestario, o pre-encaminado para ir siempre a la misma persona. El proceso también se puede enrutar en una dirección singular o dividirse en múltiples caminos diferentes.‎
+
+#### The Decision Step
+
+Se debe tomar una decisión sobre si y o cómo proceder con una instancia de proceso. Para que esto suceda, el paso de recopilación de datos a menudo también es vital. ¿La persona o el sistema que toma la decisión tiene suficiente información y en el contexto adecuado para que se tome una decisión?. Las decisiones, como todos los pasos del proceso, pueden variar dependiendo de las circunstancias. Algunas decisiones son tomadas por individuos, otras necesitan múltiples aprobaciones y, a veces, el tomador de decisiones necesita más información para proceder.‎
+
+#### The Human Task Step
+
+‎Luego tiene el paso de tarea humana, si es necesario. Esto implica que una o más tareas humanas se completen para que el proceso avance. Estas tareas suelen estar orientadas a objetivos, pueden ser en línea y en un sistema, como la capacitación en seguridad, o fuera de línea y en persona, como un nuevo empleado que recibe un recorrido por su nueva oficina el primer día. Una vez más, los detalles difieren de un proceso a otro proceso y de una empresa a otra. Algunas tareas pueden ser para individuos, otras para grupos, y pueden llevarse a cabo de diferentes maneras.‎
+
+#### The New Data Management Step
+
+Finalmente, y vale la pena señalar que estos pasos no necesariamente tienen que estar en orden secuencial, tiene lugar la nueva creación de datos durante el proceso, son datos que no existian antes de iniciar el proceso y que han resultado durante la gestación de todo el proceso.
+
+#### Summary: What are Business Processes?
+
+‎Repasemos las conclusiones clave de esta lección:‎
+
+- ‎Un proceso de negocio es un conjunto repetitivo de tareas o actividades que se completan para lograr un objetivo o resultado para un negocio.‎
+- Los procesos vienen en dos formas principales, micro y macro, dependiendo del objetivo en torno al que están diseñados.‎
+- ‎Los procesos de cola larga son micro procesos que se utilizan con menos frecuencia y tienen mucha variación. Estas son una gran primera área de enfoque para el desarrollo ciudadano.‎
+- ‎Los pasos en un proceso de negocio incluyen la iniciación, la recopilación de datos, el enrutamiento, la toma de decisiones, las tareas humanas y la gestión de nuevos datos.‎
+
+### Why are Business Processes so Important?
 
 - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
