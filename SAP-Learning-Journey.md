@@ -3,32 +3,76 @@
 </p>
 
 # Low-Code / No-Code Applications and Automations for Citizen Developers
+
 - [ ] [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)  
   - [ ] [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
-### Getting Started with Business Processes
-Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
+    
+    ### Getting Started with Business Processes
+    
+    Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
 
 ### What is a Business Process?
+
 #### Introduction
+
 Un proceso de negocio es un conjunto repetitivo de tareas o actividades que se completan para lograr un objetivo o resultado para un negocio.‎ Los pasos en un proceso pueden ser realizados por un individuo o un grupo, y pueden ser realizados manualmente o apoyados por la tecnología.‎
 
 #### The Difference Between Micro and Macro Processes
+
 ‎Los **micro procesos** son cortos, se completan en un número limitado de pasos y ayudan a lograr un solo resultado. Un buen ejemplo de un micro proceso es crear una solicitud de TI en el trabajo. Aquí, le hace una pregunta a su equipo de TI, alguien lo ayudará y luego se cierra la solicitud.‎
 
 Los **macro procesos** tienen un objetivo más amplio, como la incorporación de empleados, que se puede lograr con varios procesos más pequeños y relacionados. Si recuerda su primer día en un nuevo trabajo, su incorporación incluyó pasos como recopilar su identificación de empleado, recibir su equipo de TI y completar una capacitación de seguridad. Estos pueden ser micro procesos en sí mismos, pero se combinan para lograr el objetivo general de ayudarlo a establecerse en su nuevo trabajo.‎
 
 #### Long Tail Processes – A Great Focus for Citizen Development
 
-  - [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
-  - [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
-  - [ ] [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
-  - [ ] [Unit 5 - Build Your First Portal With SAP Work Zone](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-first-portal-with-sap-work-zone)
-  - [ ] [Unit 6 - Build Your First Process With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-your-first-process-with-sap-process-automation)
-  - [ ] [Unit 7 - Build an SAP Extension With SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-an-sap-extension-with-sap-appgyver)
-  - [ ] [Unit 8 - Build a Multi-Stage Workflow With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-multi-stage-workflow-with-sap-process-automation)
-  - [ ] [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
+Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos estamos involucrados en una serie de procesos comerciales comunes, ya sea solicitando tiempo libre del trabajo o haciendo un pedido en línea. Sin embargo, las variantes de estos procesos se personalizan para nuestras situaciones individuales, departamentos u organizaciones. No existe una plantilla definitiva para un proceso e, incluso dentro del mismo negocio, a menudo encontrará múltiples formas en que se completa el mismo proceso. Además, algunos pueden ser indocumentados o depender en gran medida de los pasos manuales, lo que dificulta que una empresa los cambie.‎
+
+‎Considere una situación en la que necesite recopilar información de los clientes que asisten a un evento. La herramienta obvia para usar es un formulario. Cree el formulario para capturar los datos necesarios y distribuirlo a los clientes que aceptaron su invitación, o tal vez al vendedor responsable de esa cuenta de cliente. Es posible que deba enviar algunos recordatorios, pero, eventualmente, todos los formularios se le enviarán por correo electrónico y tendrá la información que necesita.‎
+
+‎Luego, ingresa los datos en una hoja de cálculo y da acceso a quienes lo necesitan. Al mes siguiente hay otro evento, y requiere entradas ligeramente diferentes. Haces un segundo formulario, otra hoja de cálculo e intercambias más correos electrónicos. El mes siguiente, un tercer evento que requiere personalización nuevamente, y así sucesivamente.‎
+
+‎Estos son procesos de cola larga.‎
+
+‎Son variaciones en el mismo proceso, utilizando las mismas herramientas, pero de una manera que está desconectada de sus sistemas centrales como el software de gestión de relaciones con el cliente (CRM) y las bases de datos. Gran parte de la información que necesita para el formulario ya existe en el CRM, pero un gran proyecto de TI para conectar cada formulario al CRM sería costoso y llevaría mucho tiempo. Por lo tanto, sigue pidiendo a sus clientes que proporcionen datos que ya ha recopilado de ellos, y distribuye esos datos a otros departamentos. Este enfoque significa que todos están haciendo un trabajo repetitivo y administrando muchas hojas de cálculo diferentes.‎
+
+‎¿Cuál es la solución? La nueva tecnología low-code / no-code hace posible que los desarrolladores ciudadanos como usted construyan formularios que ya están conectados a los sistemas centrales. Sus datos de CRM podrían extraerse fácilmente, de modo que el formulario se rellene previamente y el cliente o vendedor solo necesite proporcionarle los datos que faltan en los sistemas de su empresa. Puede automatizar el proceso para enviar recordatorios, crear la nueva base de datos y distribuir la información a sus colegas. Puede construir todo esto usted mismo con herramientas de código bajo / sin código de funciones de arrastrar y soltar. Esto significa que ya no necesita esperar a que el soporte de TI cree las herramientas que necesita.‎
+
+#### Dissecting a Business Process into Steps
+
+ Pasos típicos en un proceso de negocio:
+
+- Iniciación
+
+- Recopilación de datos
+
+- Enrutamiento
+
+- Decisión
+
+- Tarea humana
+
+- Admonistración de datos
+
+
+
+- [ ] [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
+
+- [ ] [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
+
+- [ ] [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
+
+- [ ] [Unit 5 - Build Your First Portal With SAP Work Zone](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-first-portal-with-sap-work-zone)
+
+- [ ] [Unit 6 - Build Your First Process With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-your-first-process-with-sap-process-automation)
+
+- [ ] [Unit 7 - Build an SAP Extension With SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-an-sap-extension-with-sap-appgyver)
+
+- [ ] [Unit 8 - Build a Multi-Stage Workflow With SAP Process Automation](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/building-a-multi-stage-workflow-with-sap-process-automation)
+
+- [ ] [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
 
 # Developing with SAP Extension Suite
+
 - [ ] [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
   - [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
   - [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
@@ -39,6 +83,7 @@ Los **macro procesos** tienen un objetivo más amplio, como la incorporación de
   - [ ] [Unit 7 - Connection of an SAP S/4HANA Cloud System as an External Service for CAP](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/-connect-an-sap-s-4hana-cloud-system-as-an-external-service-for-cap)
 
 # Modeling in SAP HANA Cloud
+
 - [ ] [Modeling in SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud)
   - [ ] SAP HANA Cloud - Foundation
     - [ ] [Unit 1 - Introduction to SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/opportunities-for-innovation-in-the-digital-world)
@@ -56,6 +101,7 @@ Los **macro procesos** tienen un objetivo más amplio, como la incorporación de
     - [ ] [Unit 8 - Security in SAP HANA Modeling](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/introducing-roles-and-privileges)
 
 # Developing Applications Running on SAP BTP Using SAP HANA Cloud
+
 - [ ] [Developing Applications Running on SAP BTP Using SAP HANA Cloud](https://learning.sap.com/learning-journey/developing-applications-running-on-sap-btp-using-sap-hana-cloud)
   - [ ] SAP HANA Cloud - Foundation
     - [ ] [Unit 1 - Introduction to SAP HANA Cloud](https://learning.sap.com/learning-journey/developing-applications-running-on-sap-btp-using-sap-hana-cloud/opportunities-for-innovation-in-the-digital-world)
