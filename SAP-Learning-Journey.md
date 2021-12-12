@@ -185,6 +185,21 @@ El ciclo de vida de una BPM consta de las siguientes etapas.
 
 #### The Challenges of Business Process Management
 
+‎Al igual que con todos los enfoques empresariales, la implementación de BPM en toda una organización puede ser un desafío o tener limitaciones, generalmente vinculadas a la compensación entre la estandarización y la flexibilidad.‎
+
+‎La introducción de BPM puede afectar la innovación y la planificación futura. Con los recursos que se utilizan en toda su extensión, y de una manera rígida, el personal no es libre de encontrar soluciones creativas o utilizar diferentes enfoques para abordar un problema.‎
+
+‎La implementación de BPM puede implicar la contratación de consultores externos y las organizaciones pueden enfrentar una resistencia al cambio o una falta de confianza entre su personal. Esto puede hacer que el proceso sea costoso, poner una carga en la administración si la metodología no se sigue estrictamente. Puede terminar siendo ineficiente, que es lo contrario de lo que pretende lograr.‎
+
+#### Summary: Business Process Management
+
+‎La gestión de procesos de negocio es la forma en que una organización puede analizar, medir y mejorar sus procesos. Puede traer grandes beneficios, pero también puede crear una resistencia a la adaptación. Es importante lograr el equilibrio adecuado entre estandarización y eficiencia, con la capacidad de responder de manera efectiva a las condiciones cambiantes del negocio.‎
+
+‎Además, la metodología en sí no es software, pero puede ser facilitada en gran medida por el software. Al seguir los pasos sistemáticamente para comprender cómo administrar incluso los procesos más pequeños, un desarrollador ciudadano puede ver claramente cómo su automatización o aplicación de código bajo / sin código debe construirse y administrarse a lo largo de su ciclo de vida para garantizar que continúe ejecutándose de manera efectiva.‎
+
+
+
+
 
 
 
