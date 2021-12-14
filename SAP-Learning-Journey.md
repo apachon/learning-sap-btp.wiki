@@ -201,6 +201,16 @@ El ciclo de vida de una BPM consta de las siguientes etapas.
 
 #### Introduction
 
+Los BPMS son soluciones tecnológicas de nivel empresarial que permiten a las empresas diseñar, modelar, ejecutar, automatizar, monitorear y mejorar sus sistemas y procesos relacionados de manera digital.‎
+
+‎Es una parte de una solución de software completa o una combinación de herramientas, cada una de las cuales cumple una parte diferente del ciclo de vida de BPM. Departamentos como Recursos Humanos, Adquisiciones, Finanzas y Ventas procesan grandes cantidades de información. Necesitan constantemente analizar y mejorar esos datos. Los datos se utilizan para informar su toma de decisiones, lo que les permite tomar decisiones objetivas, en lugar de subjetivas en el trabajo.‎
+
+![](https://github.com/apachon/learning-sap-btp/blob/2dce563567b408fb2e40f223ed7ef75960b77254/images/2021-12-14%2012_16_28-SAP%20Learning%20-%20What%20is%20Business%20Process%20Management%20Software%20(BPMS)_%20y%202%20p%C3%A1ginas%20.png)
+
+
+
+
+
 
 
 
