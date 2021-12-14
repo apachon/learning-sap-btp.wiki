@@ -279,7 +279,7 @@ Muchos procesos de negocio aún no están organizados y gestionados de forma man
 
 ‎Usted tiene:‎
 
-‎- ‎No estandarizado
+- ‎No estandarizado
 - ‎Estandarizado‎
 - ‎Automatizado
 - ‎Optimizado
