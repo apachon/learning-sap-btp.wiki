@@ -219,14 +219,14 @@ Ya aprendimos los beneficios de la Gestión de Procesos de Negocio, entonces, ¿
 
 ‎En términos de características principales de BPMS, muchos ofrecen lo siguiente:‎
 
-‎- Un diseñador de procesos visuales, que permite a las personas esbozar un proceso. Esto también se conoce como mapeo de procesos.‎
-‎- Un generador de formularios de arrastrar y soltar, que permite ingresar datos y enrutar a los departamentos relevantes.‎
-‎- Funciones de gestión de flujo de trabajo, una forma basada en reglas para administrar el acceso y los roles, asignar tareas y establecer plazos.‎
-‎- Mecanismos de aprobación, que permiten tomar decisiones y avanzar en un proceso a medida que avanza a través de los pasos.‎
-‎- Integraciones con sistemas de software existentes, incluida la compatibilidad con la interfaz de programación de aplicaciones (API), webhooks y características que ayudan a eliminar el intercambio manual de datos.‎
-‎- Herramientas de prueba y simulación, lo que le permite ejecutar nuevos procesos antes de moverlos a producción.‎
-‎- Monitoreo de actividad y paneles de control, para ofrecer visibilidad instantánea del estado del sistema y del negocio.‎
-‎- Informes y análisis, que proporcionan información sobre los indicadores clave de rendimiento.‎
+- Un diseñador de procesos visuales, que permite a las personas esbozar un proceso. Esto también se conoce como mapeo de procesos.‎
+- Un generador de formularios de arrastrar y soltar, que permite ingresar datos y enrutar a los departamentos relevantes.‎
+- Funciones de gestión de flujo de trabajo, una forma basada en reglas para administrar el acceso y los roles, asignar tareas y establecer plazos.‎
+- Mecanismos de aprobación, que permiten tomar decisiones y avanzar en un proceso a medida que avanza a través de los pasos.‎
+- Integraciones con sistemas de software existentes, incluida la compatibilidad con la interfaz de programación de aplicaciones (API), webhooks y características que ayudan a eliminar el intercambio manual de datos.‎
+- Herramientas de prueba y simulación, lo que le permite ejecutar nuevos procesos antes de moverlos a producción.‎
+- Monitoreo de actividad y paneles de control, para ofrecer visibilidad instantánea del estado del sistema y del negocio.‎
+- Informes y análisis, que proporcionan información sobre los indicadores clave de rendimiento.‎
 
 #### BPMS and Automation
 
