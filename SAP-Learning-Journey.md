@@ -207,9 +207,28 @@ Los BPMS son soluciones tecnológicas de nivel empresarial que permiten a las em
 
 ![](https://github.com/apachon/learning-sap-btp/blob/2dce563567b408fb2e40f223ed7ef75960b77254/images/2021-12-14%2012_16_28-SAP%20Learning%20-%20What%20is%20Business%20Process%20Management%20Software%20(BPMS)_%20y%202%20p%C3%A1ginas%20.png)
 
+#### Benefits of BPM Software
 
+Ya aprendimos los beneficios de la Gestión de Procesos de Negocio, entonces, ¿cómo puede el software llevar estas ventajas al siguiente nivel? La eficiencia es uno de los puntos más significativos. BPMS no solo brinda a los empleados un conjunto de herramientas estandarizadas para administrar procesos, sino que también ayuda a que los problemas se vuelvan visibles más rápidamente. En una empresa que ejecuta cientos o miles de procesos, no siempre es fácil para la administración ver dónde van mal las cosas, y BPMS lo hace más transparente.‎
 
+‎La identificación más rápida de averías en los procesos también significa un tiempo de respuesta más rápido. Si ves que algo va mal, puedes arreglarlo antes. Eso se traduce en agilidad organizacional, la idea de que puedes cambiar la forma en que operas para que se ajuste a los objetivos, lo cual es, por supuesto, una ventaja competitiva. También significa que las soluciones se definen e implementan cuando se necesitan, en lugar de dejar que los problemas permanezcan, por lo que se mejora la calidad general del trabajo.‎
 
+‎Finalmente, BPMS fortalece el trabajo en equipo desde dos perspectivas clave. En primer lugar, la colaboración entre departamentos se vuelve más fácil, más automática y con una carga administrativa reducida. En segundo lugar, libera a las personas de hacer un trabajo aburrido que puede ser atendido por la tecnología inteligente, lo que les permite pasar más tiempo conectándose personalmente y trabajando creativamente juntos.‎
+
+#### Elements of a Complete BPMS Program
+
+‎En términos de características principales de BPMS, muchos ofrecen lo siguiente:‎
+
+‎- Un diseñador de procesos visuales, que permite a las personas esbozar un proceso. Esto también se conoce como mapeo de procesos.‎
+‎- Un generador de formularios de arrastrar y soltar, que permite ingresar datos y enrutar a los departamentos relevantes.‎
+‎- Funciones de gestión de flujo de trabajo, una forma basada en reglas para administrar el acceso y los roles, asignar tareas y establecer plazos.‎
+‎- Mecanismos de aprobación, que permiten tomar decisiones y avanzar en un proceso a medida que avanza a través de los pasos.‎
+‎- Integraciones con sistemas de software existentes, incluida la compatibilidad con la interfaz de programación de aplicaciones (API), webhooks y características que ayudan a eliminar el intercambio manual de datos.‎
+‎- Herramientas de prueba y simulación, lo que le permite ejecutar nuevos procesos antes de moverlos a producción.‎
+‎- Monitoreo de actividad y paneles de control, para ofrecer visibilidad instantánea del estado del sistema y del negocio.‎
+‎- Informes y análisis, que proporcionan información sobre los indicadores clave de rendimiento.‎
+
+#### BPMS and Automation
 
 
 
