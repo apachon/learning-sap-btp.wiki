@@ -2,12 +2,12 @@
   <img src="https://github.com/apachon/learning-sap-btp/blob/adfd7a29187f11f9a370ec8d73f1c769b5ad7b2b/images/Learning-SAP.jpg" width="416" height="292"/>
 </p>
 
-# [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers) 
+# [Low-Code / No-Code Applications and Automations for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers)
 
 ## [Unit 1 - Business Process Primer for Citizen Developers](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-business-processes)
-    
+
 ### Getting Started with Business Processes
-    
+
 Los procesos de negocio y la optimización de los procesos de negocio, son una parte vital de una empresa ganadora con empleados felices.‎ ‎La visibilidad, eficiencia y eficacia de los procesos de negocio aseguran que las organizaciones alcancen, e incluso superen, sus objetivos y permitan a las empresas diferenciarse en mercados altamente competitivos.
 
 ### What is a Business Process?
@@ -162,6 +162,7 @@ Podemos comenzar a ver una imagen aquí, el propietario del proceso define el pr
 
 Ahora analizaremos el papel de la gestión de procesos de negocio (BPM). Este es un enfoque utilizado para identificar, analizar, medir y mejorar los procesos de una organización. A pesar de que regularmente se confunde con "solo otro tipo de software", BPM no es una tecnología o pieza de software en absoluto. En cambio, debe verse más como un impulso para la excelencia operativa, ayudando a una empresa a funcionar más rápido, mejor y a un costo menor.‎
 ‎
+
 #### The Six Stages of the BPM Lifecycle
 
 El ciclo de vida de una BPM consta de las siguientes etapas.
@@ -170,7 +171,7 @@ El ciclo de vida de una BPM consta de las siguientes etapas.
 - Modelo: ‎‎donde se observa cómo debe comportarse el proceso en diferentes escenarios.‎
 - ‎Implementación: ‎‎donde se lleva a cabo el proceso y está el desarrollo de aplicaciones de soporte.‎
 - Monitorización:‎‎ donde se realiza un seguimiento de las mejoras para ver cómo funcionan.‎
-‎- Optimización:‎‎ donde se sigue modificando y mejorando el proceso.‎
+  ‎- Optimización:‎‎ donde se sigue modificando y mejorando el proceso.‎
 - ‎Reingeniera: ‎‎donde se busca simplificar un proceso si se ha vuelto demasiado complejo o no está entregando las mejoras requeridas.‎
 
 #### The Benefits of Managing the Business Process Lifecycle
@@ -230,11 +231,39 @@ Ya aprendimos los beneficios de la Gestión de Procesos de Negocio, entonces, ¿
 
 #### BPMS and Automation
 
+‎Un conjunto de características que se está volviendo cada vez más común entre el software de gestión de procesos de negocio es el conjunto de capacidades de automatización. La automatización de procesos utiliza la tecnología para realizar procesos de negocio complejos automáticamente. En otras palabras, le permite identificar tareas que a menudo son manuales y asignarlas a una pieza de software para que esta realice estas tareas de form automática. No se trata de que los robots se hagan cargo, sino que reducen más la necesidad de que las personas ingresen datos manualmente, copien líneas de hojas de cálculo o hagan clic repetidamente en los mismos botones.‎
 
+‎La automatización ha sido diseñada para eliminar cuellos de botella, reducir errores y reducir la pérdida de datos, al tiempo que aumenta la transparencia, la comunicación entre departamentos y la velocidad de procesamiento. Si bien sería genial si todos los procesos estuvieran automatizados, muchos están lejos de ello. Pero esa situación está a punto de cambiar.‎
 
+‎En el pasado, no tenía mucho sentido invertir en un gran proyecto de TI para tratar de estandarizar y automatizar micro procesos y procesos de cola larga con todas sus variantes. Las implementaciones de BPMS se centraron en los sistemas centrales y las actividades a gran escala y de misión crítica, la macro de los macro procesos.‎
 
+‎Con las posibilidades de la hiperautomatización y los avances en el desarrollo de software low-code / no-code, la gestión de procesos de negocio está entrando en una nueva era donde cualquier empleado puede decidir convertirse en un desarrollador ciudadano. Puede aprender a crear automatizaciones de procesos de manera económica y efectiva para impulsar su trabajo diario, incluso utilizando capacidades complejas como el aprendizaje automático y las integraciones con otros sistemas de software.‎
 
+#### Summary: Business Process Management Software
 
+‎El Software de Gestión de Procesos de Negocio (BPMS) es una tecnología que permite a las grandes empresas diseñar, modelar, ejecutar, automatizar, monitorear y mejorar sus sistemas y procesos relacionados de manera digital. Se basa en los beneficios de la metodología BPM al aumentar aún más la eficiencia, permitir una identificación y resolución más rápidas de problemas, elevar la calidad del trabajo, fortalecer los equipos y ayudar a las organizaciones a evolucionar hacia empresas inteligentes.‎
+
+‎La adopción de BPMS varía de una organización a otra, pero es bastante aceptada y un sello distintivo de las empresas más competitivas del mundo. Sin embargo, bastantes procesos de negocio siguen sin ser organizados hasta el día de hoy. Para comprender mejor el estado variable que existe hoy en día, debemos observar el espectro de madurez de la automatización de procesos, lo que haremos en la próxima lección.‎
+
+### Process Automation Maturity Spectrum
+
+#### Introduction
+
+Muchos procesos de negocio aún no están organizados y gestionados de forma manual, lo que quizás no te sorprenda si piensas en tu propio trabajo. ¿Por qué no están automatizados y qué les impide digitalizarse y ejecutarse a sí mismos?‎.
+
+#### The Five Stage of Process Automation
+
+‎Cuando se busca automatizar procesos, no es tan simple como simplemente tomar todos los procesos existentes y agregarles grados de automatización. En su lugar, debe comenzar por observar la etapa del espectro de madurez de automatización de procesos en la que se encuentra el proceso actual. Ahora, este espectro comprende cinco etapas del proceso de automatización:‎
+
+- ‎No estandarizado‎
+- Estandarizado‎
+- Automatizado‎
+- Optimizado‎
+- ‎Hiperautomatado, del que hablaremos en una lección posterior.‎
+
+#### The First Four Stages
+
+#### Summary: Understanding Process Automation Maturity
 
 ## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
@@ -254,13 +283,13 @@ Ya aprendimos los beneficios de la Gestión de Procesos de Negocio, entonces, ¿
 
 # [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
 
-  - [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
-  - [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
-  - [ ] [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
-  - [ ] [Unit 4 - Manual Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/deploy-manually)
-  - [ ] [Unit 5 - Authorization and Trust Management](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/define-cds-restrictions-and-roles)
-  - [ ] [Unit 6 - Automated Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/create-and-connect-a-github-repository)
-  - [ ] [Unit 7 - Connection of an SAP S/4HANA Cloud System as an External Service for CAP](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/-connect-an-sap-s-4hana-cloud-system-as-an-external-service-for-cap)
+- [ ] [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
+- [ ] [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
+- [ ] [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
+- [ ] [Unit 4 - Manual Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/deploy-manually)
+- [ ] [Unit 5 - Authorization and Trust Management](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/define-cds-restrictions-and-roles)
+- [ ] [Unit 6 - Automated Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/create-and-connect-a-github-repository)
+- [ ] [Unit 7 - Connection of an SAP S/4HANA Cloud System as an External Service for CAP](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/-connect-an-sap-s-4hana-cloud-system-as-an-external-service-for-cap)
 
 # Modeling in SAP HANA Cloud
 
