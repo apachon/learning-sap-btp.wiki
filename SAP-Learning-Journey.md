@@ -288,6 +288,8 @@ Muchos procesos de negocio aún no están organizados y gestionados de forma man
 
 ‎No nos hemos olvidado de nuestra quinta etapa, la hiperautomatización. Este es un tema clave para los desarrolladores ciudadanos, por lo que le hemos dedicado una lección más adelante en el curso. Antes de eso, nuestra siguiente lección es sobre los beneficios de implementar la automatización de procesos y algunos de los desafíos que también trae.‎
 
+### Factors for Complexity of Automation Implementation
+
 ## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
