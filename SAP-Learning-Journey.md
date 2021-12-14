@@ -279,10 +279,10 @@ Muchos procesos de negocio aún no están organizados y gestionados de forma man
 
 ‎Usted tiene:‎
 
-‎- No estandarizado‎
-‎- Estandarizado‎
-‎- Automatizado‎
-‎- Optimizado‎
+‎- ‎No estandarizado
+- ‎Estandarizado‎
+- ‎Automatizado
+- ‎Optimizado
 
 ‎Como desarrollador ciudadano, es importante comprender este espectro cuando se busca mapear sus tareas actuales y el software. Si bien sería genial si todos los procesos pudieran automatizarse, muchos necesitan progresar a lo largo de este espectro de madurez antes de que sea posible una automatización eficiente.‎
 
