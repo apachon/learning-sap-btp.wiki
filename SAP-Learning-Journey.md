@@ -261,9 +261,32 @@ Muchos procesos de negocio aún no están organizados y gestionados de forma man
 - Optimizado‎
 - ‎Hiperautomatado, del que hablaremos en una lección posterior.‎
 
+![](https://github.com/apachon/learning-sap-btp/blob/8463c65e78aef3854e6ed5ccc8addab97e511cdc/images/2021-12-14%2015_47_10-SAP%20Learning%20-%20Process%20Automation%20Maturity%20Spectrum%20y%202%20p%C3%A1ginas%20m%C3%A1s%20-%20Trabajo_%20M.png)
+
 #### The First Four Stages
 
+‎**No estandarizado**: ‎‎un proceso en el que cada instancia de ese proceso se ejecuta según sea necesario, a menudo con pasos inconsistentes y, en algunos casos, es posible que el proceso no se siga en absoluto. Este tipo de procesos a menudo incluyen múltiples correos electrónicos o conversaciones. Como resultado, pueden ser difíciles de rastrear y medir. Con estos procesos no estandarizados, a menudo no hay registro de lo que sucedió.‎
+
+**Estandarizado**: ‎‎Un proceso con pasos fijos que se pueden repetir. Sin embargo, la ejecución de estos pasos es realizada manualmente por personas. A menudo no hay alternativa si esa persona no está disponible, el proceso se retrasa o se enfrentan bloqueadores. Estos tipos de procesos pueden tener errores manuales y tener pasos indocumentados que pueden ser difíciles de rastrear o monitorear más adelante.‎
+
+‎**Automatizado**:‎‎ Estos se gestionan de forma estandarizada a través de una herramienta o sistema de automatización. Sin embargo, es posible que no sean lo suficientemente flexibles como para adaptarse a equipos individuales, regiones o variables departamentales, al igual que necesitamos hacer con nuestros procesos de cola larga. Estos procesos se ejecutarán, pero pueden necesitar intervenciones manuales a veces, como en forma de correos electrónicos, reuniones o hablar con colegas a través de aplicaciones de mensajería.‎
+
+‎**Optimizado**: ‎‎Estos están automatizados en un sistema y optimizados para las necesidades individuales de la organización o caso de uso. Por lo general, hay poca necesidad de intervención manual. Con procesos optimizados, el sistema rastrea la información y proporciona datos sobre el proceso para que sea más fácil de monitorear, analizar y mejorar a medida que avanza. Esta es una mejora considerable de un proceso no estandarizado, pero no es perfecto. Incluso con procesos optimizados, a menudo se ve que el tiempo de un empleado podría gastarse mejor en un trabajo de conocimiento importante, en lugar de administrar el proceso y sus resultados. Si bien existen métricas, no son necesariamente predictivas, es decir, nosotros, como personas, todavía necesitamos sentarnos y analizarlas, comprender dónde hacer mejoras y cómo ponerlas en acción.‎
+
 #### Summary: Understanding Process Automation Maturity
+
+‎Si piensa en sus procesos de negocio existentes, debería poder identificar en qué parte del espectro se encuentran.‎
+
+‎Usted tiene:‎
+
+‎- No estandarizado‎
+‎- Estandarizado‎
+‎- Automatizado‎
+‎- Optimizado‎
+
+‎Como desarrollador ciudadano, es importante comprender este espectro cuando se busca mapear sus tareas actuales y el software. Si bien sería genial si todos los procesos pudieran automatizarse, muchos necesitan progresar a lo largo de este espectro de madurez antes de que sea posible una automatización eficiente.‎
+
+‎No nos hemos olvidado de nuestra quinta etapa, la hiperautomatización. Este es un tema clave para los desarrolladores ciudadanos, por lo que le hemos dedicado una lección más adelante en el curso. Antes de eso, nuestra siguiente lección es sobre los beneficios de implementar la automatización de procesos y algunos de los desafíos que también trae.‎
 
 ## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
 
