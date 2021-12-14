@@ -197,7 +197,9 @@ El ciclo de vida de una BPM consta de las siguientes etapas.
 
 ‎Además, la metodología en sí no es software, pero puede ser facilitada en gran medida por el software. Al seguir los pasos sistemáticamente para comprender cómo administrar incluso los procesos más pequeños, un desarrollador ciudadano puede ver claramente cómo su automatización o aplicación de código bajo / sin código debe construirse y administrarse a lo largo de su ciclo de vida para garantizar que continúe ejecutándose de manera efectiva.‎
 
+### What is Business Process Management Software (BPMS)?
 
+#### Introduction
 
 
 
