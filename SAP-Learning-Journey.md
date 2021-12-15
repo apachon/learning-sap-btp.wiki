@@ -347,7 +347,9 @@ La automatización es su automatización de tareas básica, reemplazando pasos i
 
 ‎La automatización es su automatización de tareas básica, reemplazando pasos individuales o flujos de trabajo que una empresa ha identificado utilizando software. La hiperautomatización, al igual que la gestión de procesos de negocio, es un enfoque que busca automatizar y coordinar tanto como sea posible, incluida la identificación y mejora de procesos, pero con una influencia cada vez mayor de las capacidades de IA y aprendizaje automático. Lo hace para transformar procesos (una llamada transformación digital) y o para crear otros nuevos que de otro modo habrían sido imposibles utilizando métodos tradicionales.‎
 
+### Unit 1: Course Review and Looking Forward
 
+### Knowledge quiz
 
 
 ## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
