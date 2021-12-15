@@ -341,7 +341,11 @@ Aparece la hiperautomatización.
 
 #### How Hyperautomation Goes Beyond Standard Automations
 
+La automatización es su automatización de tareas básica, reemplazando pasos individuales o flujos de trabajo que una empresa ha identificado utilizando software. La hiperautomatización, al igual que la gestión de procesos de negocio, es un enfoque que busca automatizar y coordinar tanto como sea posible, incluida la identificación y mejora de procesos, pero con una influencia cada vez mayor de las capacidades de IA y aprendizaje automático. Lo hace para transformar procesos (una llamada transformación digital) y o para crear otros nuevos que de otro modo habrían sido imposibles utilizando métodos tradicionales.‎
+
 #### Summary: Hyperautomation Powers the Citizen Developer
+
+‎La automatización es su automatización de tareas básica, reemplazando pasos individuales o flujos de trabajo que una empresa ha identificado utilizando software. La hiperautomatización, al igual que la gestión de procesos de negocio, es un enfoque que busca automatizar y coordinar tanto como sea posible, incluida la identificación y mejora de procesos, pero con una influencia cada vez mayor de las capacidades de IA y aprendizaje automático. Lo hace para transformar procesos (una llamada transformación digital) y o para crear otros nuevos que de otro modo habrían sido imposibles utilizando métodos tradicionales.‎
 
 
 
