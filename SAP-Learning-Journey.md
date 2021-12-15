@@ -325,7 +325,23 @@ El punto principal aquí es que primero te enfocas en los procesos más simples.
 
 ### The Emergence of Hyperautomation
 
+#### Introduction
 
+Aparece la hiperautomatización.
+
+#### What is Hyperautomation?
+
+‎La hiperautomatización es un enfoque disciplinado e impulsado por el negocio que las organizaciones utilizan para identificar y automatizar rápidamente tantos procesos comerciales y de TI como sea posible. Esto se puede lograr utilizando múltiples tecnologías, herramientas o plataformas, incluidos muchos términos con los que puede estar familiarizado:‎
+
+- ‎Inteligencia artificial (IA)‎
+- ‎Aprendizaje automático (ML)‎
+- Automatización robótica de procesos (RPA)‎
+- ‎Software de gestión de procesos de negocio (BPMS)‎
+- Una gama cada vez mayor de herramientas de código bajo o sin código‎
+
+#### How Hyperautomation Goes Beyond Standard Automations
+
+#### Summary: Hyperautomation Powers the Citizen Developer
 
 
 
