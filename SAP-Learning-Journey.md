@@ -321,6 +321,9 @@ Cada proceso de negocio tiene objetivos, caminos y necesidades únicos. Hay cuat
 
 #### Summary: Stay Away from Complexity with Automation
 
+El punto principal aquí es que primero te enfocas en los procesos más simples. Comprenda cómo ver el trabajo que está haciendo y los flujos de trabajo que administra y mapee su nivel de complejidad. Encuentre los procesos menos complejos porque ahí es donde tendrá ganancias más rápidas y un impacto en la eficiencia de su organización casi de inmediato. También se sentirá más cómodo construyendo sus propias extensiones de software.‎
+
+### The Emergence of Hyperautomation
 
 
 
@@ -343,8 +346,82 @@ Cada proceso de negocio tiene objetivos, caminos y necesidades únicos. Hay cuat
 
 ## [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
 
-# [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
 ## [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
 ## [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
 ## [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
