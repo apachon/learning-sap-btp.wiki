@@ -354,19 +354,12 @@ La automatización es su automatización de tareas básica, reemplazando pasos i
 #### Learning Objectives
 
 - Comprender la terminología del desarrollo e hiperautomatización de low-code/no-code (LCNC).
-
-‎- Ver los problemas a los que se enfrentan las empresas de todo el mundo y por qué LCNC se ve como una solución.‎
-
+- Ver los problemas a los que se enfrentan las empresas de todo el mundo y por qué LCNC se ve como una solución.‎
 - Estudiar los diferentes tipos de personas que están involucradas en LCNC, principalmente desarrolladores ciudadanos, desarrolladores profesionales y administradores de TI.‎
-
-‎- Revisar los beneficios específicos para las empresas que implementan LCNC y el desarrollo ciudadano utilizando ejemplos del mundo real en varias líneas de negocio.‎
-
-‎- Conocer los desafíos y obstáculos para implementar LCNC y el desarrollo ciudadano.‎
-
-‎- Descubrir cómo el departamento de TI puede establecer un centro de excelencia para guiar el LCNC y el despliegue de desarrollo ciudadano en su empresa.‎
-
-‎- Comprender cómo fomentar su propio crecimiento como desarrollador ciudadano y la práctica del desarrollo ciudadano en su equipo.‎
-
+- Revisar los beneficios específicos para las empresas que implementan LCNC y el desarrollo ciudadano utilizando ejemplos del mundo real en varias líneas de negocio.‎
+- Conocer los desafíos y obstáculos para implementar LCNC y el desarrollo ciudadano.‎
+- Descubrir cómo el departamento de TI puede establecer un centro de excelencia para guiar el LCNC y el despliegue de desarrollo ciudadano en su empresa.‎
+- Comprender cómo fomentar su propio crecimiento como desarrollador ciudadano y la práctica del desarrollo ciudadano en su equipo.‎
 
 #### The Case for Citizen Development and Low-Code / No-Code
 
