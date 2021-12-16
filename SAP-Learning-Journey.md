@@ -347,12 +347,32 @@ La automatización es su automatización de tareas básica, reemplazando pasos i
 
 ‎La automatización es su automatización de tareas básica, reemplazando pasos individuales o flujos de trabajo que una empresa ha identificado utilizando software. La hiperautomatización, al igual que la gestión de procesos de negocio, es un enfoque que busca automatizar y coordinar tanto como sea posible, incluida la identificación y mejora de procesos, pero con una influencia cada vez mayor de las capacidades de IA y aprendizaje automático. Lo hace para transformar procesos (una llamada transformación digital) y o para crear otros nuevos que de otro modo habrían sido imposibles utilizando métodos tradicionales.‎
 
-### Unit 1: Course Review and Looking Forward
-
-### Knowledge quiz
-
-
 ## [Unit 2 - Introduction to Citizen Development and Low-Code/No-Code](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-citizen-development)
+
+### Getting Started with Citizen Development
+
+#### Learning Objectives
+
+‎- Comprender la terminología del desarrollo e hiperautomatización de low-code/no-code (LCNC).
+‎- Ver los problemas a los que se enfrentan las empresas de todo el mundo y por qué LCNC se ve como una solución.‎
+- Estudiar los diferentes tipos de personas que están involucradas en LCNC, principalmente desarrolladores ciudadanos, desarrolladores profesionales y administradores de TI.‎
+‎- Revisar los beneficios específicos para las empresas que implementan LCNC y el desarrollo ciudadano utilizando ejemplos del mundo real en varias líneas de negocio.‎
+‎- Conocer los desafíos y obstáculos para implementar LCNC y el desarrollo ciudadano.‎
+‎- Descubrir cómo el departamento de TI puede establecer un centro de excelencia para guiar el LCNC y el despliegue de desarrollo ciudadano en su empresa.‎
+‎- Comprender cómo fomentar su propio crecimiento como desarrollador ciudadano y la práctica del desarrollo ciudadano en su equipo.‎
+
+#### The Case for Citizen Development and Low-Code / No-Code
+
+‎El desarrollo ciudadano es una solución disruptiva para abordar la brecha en la experiencia técnica, especialmente la de los desarrolladores profesionales, que existe en el mundo de hoy, y ofrece una excelente manera de fomentar una cultura de innovación. Combinado con la nueva tecnología empresarial low-code / no-code, da poder a aquellos que no escriben código, pero que tienen una buena comprensión de las necesidades y desafíos comerciales. Son estas personas las que ahora pueden construir automatizaciones y extensiones que ayudan a abordar mejor los requisitos de su trabajo diario, al mismo tiempo que reducen los riesgos de errores humanos y ofrecen mejores experiencias al cliente.
+
+### What are Citizen Development, LCNC, and Hyperautomation?
+
+#### Introduction
+#### No-code Development Overview
+#### Low-code Development Overview
+#### Hyperautomation Revisited
+#### Summary: What are Citizen Development, Low-Code / No-Code, and Hyperautomation?
+
 
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
 
