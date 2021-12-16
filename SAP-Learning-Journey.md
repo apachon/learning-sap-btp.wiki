@@ -353,7 +353,7 @@ La automatización es su automatización de tareas básica, reemplazando pasos i
 
 #### Learning Objectives
 
-‎- Comprender la terminología del desarrollo e hiperautomatización de low-code/no-code (LCNC).
+- Comprender la terminología del desarrollo e hiperautomatización de low-code/no-code (LCNC).
 ‎- Ver los problemas a los que se enfrentan las empresas de todo el mundo y por qué LCNC se ve como una solución.‎
 - Estudiar los diferentes tipos de personas que están involucradas en LCNC, principalmente desarrolladores ciudadanos, desarrolladores profesionales y administradores de TI.‎
 ‎- Revisar los beneficios específicos para las empresas que implementan LCNC y el desarrollo ciudadano utilizando ejemplos del mundo real en varias líneas de negocio.‎
