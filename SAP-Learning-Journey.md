@@ -368,11 +368,45 @@ La automatización es su automatización de tareas básica, reemplazando pasos i
 ### What are Citizen Development, LCNC, and Hyperautomation?
 
 #### Introduction
+
+‎Puedes pensar en ello como si estuviera en un espectro de complejidad. En un extremo del espectro se encuentra el software que puede construir utilizando funciones de arrastrar y soltar, la llamada funcionalidad "Lo que ve es lo que obtiene" ('WYSIWYG'), sin escribir una sola línea de código. Eso es lo que llamamos desarrollo sin código. Esta es la nueva y emocionante forma de construir software que usted, como aspirante a desarrollador ciudadano, está aquí para aprender.‎
+
+‎En el otro extremo del espectro, tiene el trabajo más complejo, el desarrollo de software tradicional donde se requiere un conocimiento de programación de alto nivel y experiencia en desarrollo profesional para construir.‎
+
 #### No-code Development Overview
+
+El desarrollo sin código es para las personas que tienen pocos o ningún conocimiento para escribir de cero software.
+
+‎Con NC sólo necesitas conocer los tipos de tareas y procesos que realiza diariamente para satisfacer sus necesidades y objetivos generales y los de su empresa.
+
+Las aplicaciones sin código generalmente se construyen a nivel de grupo de trabajo o departamental, por ejemplo, para un equipo específico en finanzas o para todo el departamento de finanzas.‎
+
+‎Te dan el poder, por lo que no necesitas ninguna ayuda de desarrolladores profesionales. Sin embargo, también hay muchos desarrolladores profesionales que aman las herramientas sin código porque hacen que su trabajo sea mucho más rápido.‎
+
 #### Low-code Development Overview
+
+Como su nombre indica es más complejo y necesita tener más conocimientos que el NC pero no llega a los niveles de complejidad de tener que escribir código en un determinado lenguaje.
+
+LC requiere que tengas por lo menos algunos conocimientos de lógica y pensamiento analítico.
+
 #### Hyperautomation Revisited
+
+‎La hiperautomatización es un término relativamente nuevo, que solo apareció en el mercado a finales de 2019. Es un enfoque disciplinado e impulsado por el negocio que las organizaciones utilizan para identificar y automatizar rápidamente tantos procesos como sea posible. Esto se puede lograr utilizando múltiples tecnologías, herramientas o plataformas, incluidos muchos términos con los que puede estar familiarizado, como inteligencia artificial (IA), aprendizaje automático, automatización de procesos robóticos (RPA) y software de gestión de procesos comerciales.‎
+
+‎La automatización, sin el "hiper" al frente, es su automatización básica de tareas, reemplazando pasos individuales o flujos de trabajo que una empresa ha identificado utilizando software.‎
+
+‎La hiperautomatización es un enfoque expansivo que busca automatizar y coordinar tanto como sea posible, incluida la identificación y mejora de procesos, pero con una influencia cada vez mayor de las capacidades de IA y aprendizaje automático.‎
+
+‎Con la tecnología LCNC, los desarrolladores ciudadanos pueden hiperautomatizar su trabajo utilizando estas tecnologías avanzadas, que anteriormente solo eran accesibles en el ámbito del desarrollo profesional.‎
+
+![](https://github.com/apachon/learning-sap-btp/blob/1a01e19f1e52cde3ba5ca79b06f35c64c73d6763/images/2021-12-16%2011_56_35-SAP%20Learning%20-%20What%20are%20Citizen%20Development,%20LCNC,%20and%20Hyperautomation_%20y%203%20p%C3%A1gi.png)
+
 #### Summary: What are Citizen Development, Low-Code / No-Code, and Hyperautomation?
 
+‎- El desarrollo sin código está destinado principalmente a ayudar a los empleados que son expertos en procesos a automatizar tareas, crear aplicaciones u optimizar sus propias actividades comerciales.‎
+‎- Los desarrolladores profesionales utilizan herramientas sin código para acelerar su trabajo de desarrollo básico para que puedan centrarse en conceptos más complicados.‎
+‎- El desarrollo de código bajo está diseñado para permitir a los empleados con conocimientos de software, como expertos en desarrollo de procesos y desarrolladores profesionales, crear e integrar procesos y aplicaciones de usuario final, y crear bloques de construcción WYSIWIG para el desarrollo sin código.‎
+‎- La hiperautomatización es la aplicación de tecnologías avanzadas para identificar y automatizar rápidamente tantos procesos de negocios y de TI como sea posible.‎
 
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
 
