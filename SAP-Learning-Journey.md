@@ -404,8 +404,11 @@ LC requiere que tengas por lo menos algunos conocimientos de lógica y pensamien
 #### Summary: What are Citizen Development, Low-Code / No-Code, and Hyperautomation?
 
 ‎- El desarrollo sin código está destinado principalmente a ayudar a los empleados que son expertos en procesos a automatizar tareas, crear aplicaciones u optimizar sus propias actividades comerciales.‎
+
 ‎- Los desarrolladores profesionales utilizan herramientas sin código para acelerar su trabajo de desarrollo básico para que puedan centrarse en conceptos más complicados.‎
+
 ‎- El desarrollo de código bajo está diseñado para permitir a los empleados con conocimientos de software, como expertos en desarrollo de procesos y desarrolladores profesionales, crear e integrar procesos y aplicaciones de usuario final, y crear bloques de construcción WYSIWIG para el desarrollo sin código.‎
+
 ‎- La hiperautomatización es la aplicación de tecnologías avanzadas para identificar y automatizar rápidamente tantos procesos de negocios y de TI como sea posible.‎
 
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
