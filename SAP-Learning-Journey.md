@@ -411,6 +411,16 @@ LC requiere que tengas por lo menos algunos conocimientos de lógica y pensamien
 
 - La hiperautomatización es la aplicación de tecnologías avanzadas para identificar y automatizar rápidamente tantos procesos de negocios y de TI como sea posible.‎
 
+### Enterprise Problems and LCNC Solutions
+
+#### Introduction
+
+#### Companies are Drowning in Data
+
+
+
+
+
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
 
 ## [Unit 4 - Build a No-Code Mobile App with SAP AppGyver](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-no-code-in-appgyver)
