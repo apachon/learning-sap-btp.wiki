@@ -312,9 +312,9 @@ Cada proceso de negocio tiene objetivos, caminos y necesidades únicos. Hay cuat
 #### Routes and Logic Complexity
 
  ¿Cuántas rutas diferentes hay en el proceso? ¿Cuánta lógica se requiere para determinar qué ruta tomar? ¿Qué tipo de decisiones se están tomando durante el proceso? Una sola ruta, con lógica simple y sin aprobaciones es básica. Si puede automatizarlo, hágalo. Muchas rutas divergentes, con lógica de varios niveles y múltiples decisiones de alto riesgo, pueden tener barreras. Como desarrollador ciudadano, quieres evitar esto.‎
- 
+
 #### Data and Metrics Complexity
- 
+
 ¿Qué tipos de datos se requieren para ejecutar el proceso? ¿Cuántas integraciones de sistemas se requieren? ¿Cómo se utilizan las métricas y los informes? ¿Quién necesita acceso a métricas e informes? Los procesos más sencillos son aquellos que utilizan datos estándar, donde los informes son retroactivos y cuando solo los propietarios de los procesos deben preocuparse por el monitoreo. Ese es un buen territorio para un desarrollador ciudadano.‎
 
 ‎Alternativamente, las automatizaciones de procesos problemáticos son aquellas que requieren datos personalizados, necesitan múltiples integraciones o integraciones externas solamente, los informes deben ser predictivos y las personas externas necesitan acceder a ellos. Este tipo de procesos pueden no ser el mejor punto de partida para un desarrollador ciudadano.‎
@@ -403,10 +403,13 @@ LC requiere que tengas por lo menos algunos conocimientos de lógica y pensamien
 
 #### Summary: What are Citizen Development, Low-Code / No-Code, and Hyperautomation?
 
-‎- El desarrollo sin código está destinado principalmente a ayudar a los empleados que son expertos en procesos a automatizar tareas, crear aplicaciones u optimizar sus propias actividades comerciales.‎
-‎- Los desarrolladores profesionales utilizan herramientas sin código para acelerar su trabajo de desarrollo básico para que puedan centrarse en conceptos más complicados.‎
-‎- El desarrollo de código bajo está diseñado para permitir a los empleados con conocimientos de software, como expertos en desarrollo de procesos y desarrolladores profesionales, crear e integrar procesos y aplicaciones de usuario final, y crear bloques de construcción WYSIWIG para el desarrollo sin código.‎
-‎- La hiperautomatización es la aplicación de tecnologías avanzadas para identificar y automatizar rápidamente tantos procesos de negocios y de TI como sea posible.‎
+- ‎El desarrollo sin código está destinado principalmente a ayudar a los empleados que son expertos en procesos a automatizar tareas, crear aplicaciones u optimizar sus propias actividades comerciales.‎
+
+- Los desarrolladores profesionales utilizan herramientas sin código para acelerar su trabajo de desarrollo básico para que puedan centrarse en conceptos más complicados.‎
+
+- El desarrollo de código bajo está diseñado para permitir a los empleados con conocimientos de software, como expertos en desarrollo de procesos y desarrolladores profesionales, crear e integrar procesos y aplicaciones de usuario final, y crear bloques de construcción WYSIWIG para el desarrollo sin código.‎
+
+- La hiperautomatización es la aplicación de tecnologías avanzadas para identificar y automatizar rápidamente tantos procesos de negocios y de TI como sea posible.‎
 
 ## [Unit 3 - Introduction to Low-Code/No-Code Application Development](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/getting-started-with-low-code-no-code-application-development)
 
@@ -422,106 +425,50 @@ LC requiere que tengas por lo menos algunos conocimientos de lógica y pensamien
 
 ## [Unit 9 - How to Run a Citizen Developer Hackathon in Your Team](https://learning.sap.com/learning-journey/low-code-no-code-applications-and-automations-for-citizen-developers/running-a-citizen-developer-hackathon-in-your-team)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # [Developing with SAP Extension Suite](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite)
+
 ## [Unit 1 - Development Environment and CAP-Project](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/get-started)
+
 ## [Unit 2 - User Interface and Business Logic](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/generate-the-user-interface)
+
 ## [Unit 3 - External Services](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/add-an-external-service)
+
 ## [Unit 4 - Manual Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/deploy-manually)
+
 ## [Unit 5 - Authorization and Trust Management](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/define-cds-restrictions-and-roles)
+
 ## [Unit 6 - Automated Deployment](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/create-and-connect-a-github-repository)
+
 ## [Unit 7 - Connection of an SAP S/4HANA Cloud System as an External Service for CAP](https://learning.sap.com/learning-journey/developing-with-sap-extension-suite/-connect-an-sap-s-4hana-cloud-system-as-an-external-service-for-cap)
 
 # [Modeling in SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud)
 
 ## SAP HANA Cloud - Foundation
+
 ## [Unit 1 - Introduction to SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/opportunities-for-innovation-in-the-digital-world)
+
 ## [Unit 2 - Administration of SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/basic-concepts-and-terminology-of-btp-and-sap-hana-cloud)
+
 ## [Unit 3 - Analytical Processing with SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/developing-data-models-with-sap-hana-cloud)
+
 ## [Unit 4 - Developing Applications on SAP HANA Cloud](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/basic-development-concepts)
 
 ## SAP HANA Cloud - Modeling
+
 ## [Unit 1 - SAP Business Application Studio](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/getting-started-with-sap-business-application-studio)
+
 ## [Unit 2 - Calculation Views](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/introducing-calculation-views)
+
 ## [Unit 3 - Using Nodes in Calculation Views](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/using-projection-nodes)
+
 ## [Unit 4 - Modeling Functions](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/generating-restricted-and-calculated-columns)
+
 ## [Unit 5 - Using SQL in Models](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/introducing-sap-hana-sql)
+
 ## [Unit 6 - Optimization of Models](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/implement-good-modeling-practices)
+
 ## [Unit 7 - Management and Administration of Models](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/working-with-modeling-content-in-a-project)
+
 ## [Unit 8 - Security in SAP HANA Modeling](https://learning.sap.com/learning-journey/modeling-in-sap-hana-cloud/introducing-roles-and-privileges)
 
 # Developing Applications Running on SAP BTP Using SAP HANA Cloud
