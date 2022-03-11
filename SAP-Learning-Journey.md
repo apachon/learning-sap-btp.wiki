@@ -42,12 +42,12 @@ Entra en juego un tercert térmono, los procesos de **"cola larga"**. Todos esta
 
  Pasos típicos en un proceso de negocio:
 
-- Iniciación
-- Recopilación de datos
-- Enrutamiento
-- Decisión
-- Tarea humana
-- Administración de datos
+- Iniciación.
+- Recopilación de datos.
+- Enrutamiento.
+- Decisión.
+- Tarea humana.
+- Administración de datos.
 
 #### The Initiation Step
 
